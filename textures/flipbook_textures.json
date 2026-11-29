@@ -1,29 +1,5 @@
 [
   {
-    "flipbook_texture": "textures/blocks/world/grove/common/heart",
-    "atlas_tile": "linesia_wood_heart",
-    "ticks_per_frame": 3,
-    "blend_frames": true
-  },
-  {
-    "flipbook_texture": "textures/blocks/world/grove/common/heart_gold",
-    "atlas_tile": "linesia_wood_heart_gold",
-    "ticks_per_frame": 3,
-    "blend_frames": true
-  },
-  {
-    "flipbook_texture": "textures/blocks/world/grove/common/heart_astral",
-    "atlas_tile": "linesia_wood_heart_astral",
-    "ticks_per_frame": 3,
-    "blend_frames": true
-  },
-  {
-    "flipbook_texture": "textures/blocks/world/grove/common/hive_gold",
-    "atlas_tile": "linesia_wood_hive_gold",
-    "ticks_per_frame": 3,
-    "blend_frames": true
-  },
-  {
     "flipbook_texture": "textures/blocks/energy/state/screen_on",
     "atlas_tile": "linesia_energy_screen_on",
     "ticks_per_frame": 3,
