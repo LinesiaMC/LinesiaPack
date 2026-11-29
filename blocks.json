@@ -35,9 +35,6 @@
   "linesia:gate_padlock": {
     "sound": "chain"
   },
-  "linesia:mine_carriere_iron_ore": {
-    "sound": "stone"
-  },
   "linesia:mine_geode_amethyste_ore": {
     "sound": "amethyst_block"
   },
@@ -52,18 +49,6 @@
   },
   "linesia:mine_enfer_random_ore": {
     "sound": "stone"
-  },
-  "linesia:dig_plage_iron_ore": {
-    "sound": "gravel"
-  },
-  "linesia:mine_chest_rich": {
-    "sound": "chain"
-  },
-  "linesia:mine_urn": {
-    "sound": "decorated_pot"
-  },
-  "linesia:mine_urn_rich": {
-    "sound": "decorated_pot"
   },
   "linesia:wood_hameau_log": {
     "sound": "wood"

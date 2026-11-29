@@ -27,9 +27,6 @@
     "enderman_generator": {
       "textures": "textures/blocks/enderman_generator"
     },
-    "linesia_dig_plage_iron_ore": {
-      "textures": "textures/blocks/world/dig/plage/iron_ore"
-    },
     "linesia_energy_accelerator": {
       "textures": "textures/blocks/energy/accelerator"
     },
@@ -305,12 +302,6 @@
     },
     "linesia_enriched_soil_top": {
       "textures": "textures/blocks/farm/enriched_soil_top"
-    },
-    "linesia_farm_crate": {
-      "textures": "textures/blocks/world/farm/common/crate"
-    },
-    "linesia_farm_crate_gold": {
-      "textures": "textures/blocks/world/farm/common/crate_gold"
     },
     "linesia_gate_forcefield": {
       "textures": "textures/blocks/world/gates/forcefield"
@@ -1320,15 +1311,6 @@
     "linesia_hub_tuto_wheat_young": {
       "textures": "textures/blocks/wheat_stage_2"
     },
-    "linesia_mine_carriere_iron_ore": {
-      "textures": "textures/blocks/world/mine/carriere/iron_ore"
-    },
-    "linesia_mine_chest": {
-      "textures": "textures/blocks/world/mine/common/chest"
-    },
-    "linesia_mine_chest_rich": {
-      "textures": "textures/blocks/world/mine/common/chest_rich"
-    },
     "linesia_mine_enfer_onyx_ore": {
       "textures": "textures/blocks/world/mine/enfer/onyx_ore"
     },
@@ -1343,12 +1325,6 @@
     },
     "linesia_mine_geode_amethyste_ore": {
       "textures": "textures/blocks/world/mine/geode/amethyste_ore"
-    },
-    "linesia_mine_urn": {
-      "textures": "textures/blocks/world/mine/common/urn"
-    },
-    "linesia_mine_urn_rich": {
-      "textures": "textures/blocks/world/mine/common/urn_rich"
     },
     "linesia_onyx_crop_0": {
       "textures": "textures/blocks/farm/onyx_crop_stage_0"
