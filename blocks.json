@@ -50,6 +50,27 @@
   "linesia:mine_enfer_random_ore": {
     "sound": "stone"
   },
+  "linesia:mine_nether_rubis_ore": {
+    "sound": "nether_gold_ore"
+  },
+  "linesia:mine_nether_onyx_random_ore": {
+    "sound": "nether_gold_ore"
+  },
+  "linesia:mine_nether_onyx_ore": {
+    "sound": "nether_gold_ore"
+  },
+  "linesia:mine_pvp_amethyste_ore": {
+    "sound": "amethyst_block"
+  },
+  "linesia:mine_pvp_rubis_ore": {
+    "sound": "deepslate"
+  },
+  "linesia:mine_pvp_rubis_random_ore": {
+    "sound": "deepslate"
+  },
+  "linesia:mine_pvp_onyx_random_ore": {
+    "sound": "deepslate"
+  },
   "linesia:wood_hameau_log": {
     "sound": "wood"
   },

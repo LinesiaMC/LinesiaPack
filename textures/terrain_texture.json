@@ -1326,6 +1326,27 @@
     "linesia_mine_geode_amethyste_ore": {
       "textures": "textures/blocks/world/mine/geode/amethyste_ore"
     },
+    "linesia_mine_nether_onyx_ore": {
+      "textures": "textures/blocks/world/mine/nether/onyx_ore"
+    },
+    "linesia_mine_nether_onyx_random_ore": {
+      "textures": "textures/blocks/world/mine/nether/onyx_random_ore"
+    },
+    "linesia_mine_nether_rubis_ore": {
+      "textures": "textures/blocks/world/mine/nether/rubis_ore"
+    },
+    "linesia_mine_pvp_amethyste_ore": {
+      "textures": "textures/blocks/world/mine/pvp/amethyste_ore"
+    },
+    "linesia_mine_pvp_onyx_random_ore": {
+      "textures": "textures/blocks/world/mine/pvp/onyx_random_ore"
+    },
+    "linesia_mine_pvp_rubis_ore": {
+      "textures": "textures/blocks/world/mine/pvp/rubis_ore"
+    },
+    "linesia_mine_pvp_rubis_random_ore": {
+      "textures": "textures/blocks/world/mine/pvp/rubis_random_ore"
+    },
     "linesia_onyx_crop_0": {
       "textures": "textures/blocks/farm/onyx_crop_stage_0"
     },
