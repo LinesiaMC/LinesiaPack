@@ -1008,39 +1008,6 @@
         "linesia_ghostskin_wool_colored_yellow": {
             "textures": "textures/blocks/wool_colored_yellow"
         },
-        "linesia_hub_tuto_dug": {
-            "textures": "textures/blocks/kit/dirt_dark"
-        },
-        "linesia_hub_tuto_gravel": {
-            "textures": "textures/blocks/kit/gravel"
-        },
-        "linesia_hub_tuto_log_side": {
-            "textures": "textures/blocks/kit/log_oak_side"
-        },
-        "linesia_hub_tuto_log_stripped_side": {
-            "textures": "textures/blocks/kit/stripped_oak_side"
-        },
-        "linesia_hub_tuto_log_stripped_top": {
-            "textures": "textures/blocks/kit/stripped_oak_top"
-        },
-        "linesia_hub_tuto_log_top": {
-            "textures": "textures/blocks/kit/log_oak_top"
-        },
-        "linesia_hub_tuto_ore": {
-            "textures": "textures/blocks/world/hub/tuto_ore"
-        },
-        "linesia_hub_tuto_ore_mined": {
-            "textures": "textures/blocks/kit/cobble"
-        },
-        "linesia_hub_tuto_sand": {
-            "textures": "textures/blocks/kit/sand"
-        },
-        "linesia_hub_tuto_wheat": {
-            "textures": "textures/blocks/wheat_stage_7"
-        },
-        "linesia_hub_tuto_wheat_young": {
-            "textures": "textures/blocks/wheat_stage_2"
-        },
         "linesia_mine_enfer_onyx_ore": {
             "textures": "textures/blocks/world/mine/enfer/onyx_ore"
         },
