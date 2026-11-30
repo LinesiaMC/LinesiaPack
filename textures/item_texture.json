@@ -1,1173 +1,1137 @@
 {
-  "resource_pack_name": "Linesia",
-  "texture_name": "atlas.items",
-  "texture_data": {
-    "afzelia_bark": {
-      "textures": "textures/items/wood_bark/afzelia_bark"
-    },
-    "amethyste_apple": {
-      "textures": "textures/items/apple/amethyste_apple"
-    },
-    "amethyste_boots": {
-      "textures": "textures/items/armors/amethyste_boots"
-    },
-    "amethyste_boots_lumineux": {
-      "textures": "textures/items/armors/amethyste_boots_lumineux"
-    },
-    "amethyste_boots_royal": {
-      "textures": "textures/items/armors/amethyste_boots_royal"
-    },
-    "amethyste_boots_tenebreux": {
-      "textures": "textures/items/armors/amethyste_boots_tenebreux"
-    },
-    "amethyste_chestplate": {
-      "textures": "textures/items/armors/amethyste_chestplate"
-    },
-    "amethyste_chestplate_lumineux": {
-      "textures": "textures/items/armors/amethyste_chestplate_lumineux"
-    },
-    "amethyste_chestplate_royal": {
-      "textures": "textures/items/armors/amethyste_chestplate_royal"
-    },
-    "amethyste_chestplate_tenebreux": {
-      "textures": "textures/items/armors/amethyste_chestplate_tenebreux"
-    },
-    "amethyste_helmet": {
-      "textures": "textures/items/armors/amethyste_helmet"
-    },
-    "amethyste_helmet_lumineux": {
-      "textures": "textures/items/armors/amethyste_helmet_lumineux"
-    },
-    "amethyste_helmet_royal": {
-      "textures": "textures/items/armors/amethyste_helmet_royal"
-    },
-    "amethyste_helmet_tenebreux": {
-      "textures": "textures/items/armors/amethyste_helmet_tenebreux"
-    },
-    "amethyste_ingot": {
-      "textures": "textures/items/ingot/amethyste_ingot"
-    },
-    "amethyste_leggings": {
-      "textures": "textures/items/armors/amethyste_leggings"
-    },
-    "amethyste_leggings_lumineux": {
-      "textures": "textures/items/armors/amethyste_leggings_lumineux"
-    },
-    "amethyste_leggings_royal": {
-      "textures": "textures/items/armors/amethyste_leggings_royal"
-    },
-    "amethyste_leggings_tenebreux": {
-      "textures": "textures/items/armors/amethyste_leggings_tenebreux"
-    },
-    "amethyste_sword": {
-      "textures": "textures/items/sword/amethyste_sword"
-    },
-    "antiback_stick": {
-      "textures": "textures/items/stick/antiback_stick"
-    },
-    "antibuild_stick": {
-      "textures": "textures/items/stick/antibuild_stick"
-    },
-    "antiitem_stick": {
-      "textures": "textures/items/stick/antiitem_stick"
-    },
-    "antipearl_stick": {
-      "textures": "textures/items/stick/antipearl_stick"
-    },
-    "ash_bark": {
-      "textures": "textures/items/wood_bark/ash_bark"
-    },
-    "astral_bark": {
-      "textures": "textures/items/wood_bark/astral_bark"
-    },
-    "bump": {
-      "textures": "textures/items/stick/bump"
-    },
-    "carp": {
-      "textures": "textures/items/fish/carp"
-    },
-    "cash": {
-      "textures": "textures/items/item/cash"
-    },
-    "cassia_bark": {
-      "textures": "textures/items/wood_bark/cassia_bark"
-    },
-    "casuarina_bark": {
-      "textures": "textures/items/wood_bark/casuarina_bark"
-    },
-    "cedar_bark": {
-      "textures": "textures/items/wood_bark/cedar_bark"
-    },
-    "chorus_bulb": {
-      "textures": "textures/items/end/chorus_bulb"
-    },
-    "destruction_stick": {
-      "textures": "textures/items/item/destruction_stick"
-    },
-    "diamant_boots": {
-      "textures": "textures/items/diamond_boots"
-    },
-    "diamant_boots_lumineux": {
-      "textures": "textures/items/armors/diamant_boots_lumineux"
-    },
-    "diamant_boots_royal": {
-      "textures": "textures/items/armors/diamant_boots_royal"
-    },
-    "diamant_boots_tenebreux": {
-      "textures": "textures/items/armors/diamant_boots_tenebreux"
-    },
-    "diamant_chestplate": {
-      "textures": "textures/items/diamond_chestplate"
-    },
-    "diamant_chestplate_lumineux": {
-      "textures": "textures/items/armors/diamant_chestplate_lumineux"
-    },
-    "diamant_chestplate_royal": {
-      "textures": "textures/items/armors/diamant_chestplate_royal"
-    },
-    "diamant_chestplate_tenebreux": {
-      "textures": "textures/items/armors/diamant_chestplate_tenebreux"
-    },
-    "diamant_helmet": {
-      "textures": "textures/items/diamond_helmet"
-    },
-    "diamant_helmet_lumineux": {
-      "textures": "textures/items/armors/diamant_helmet_lumineux"
-    },
-    "diamant_helmet_royal": {
-      "textures": "textures/items/armors/diamant_helmet_royal"
-    },
-    "diamant_helmet_tenebreux": {
-      "textures": "textures/items/armors/diamant_helmet_tenebreux"
-    },
-    "diamant_leggings": {
-      "textures": "textures/items/diamond_leggings"
-    },
-    "diamant_leggings_lumineux": {
-      "textures": "textures/items/armors/diamant_leggings_lumineux"
-    },
-    "diamant_leggings_royal": {
-      "textures": "textures/items/armors/diamant_leggings_royal"
-    },
-    "diamant_leggings_tenebreux": {
-      "textures": "textures/items/armors/diamant_leggings_tenebreux"
-    },
-    "diamant_sword": {
-      "textures": "textures/items/diamond_sword"
-    },
-    "double_xp_potion": {
-      "textures": "textures/items/doublexp/double_xp_potion"
-    },
-    "double_xp_potion_bucheron": {
-      "textures": "textures/items/doublexp/double_xp_potion_bucheron"
-    },
-    "double_xp_potion_farmeur": {
-      "textures": "textures/items/doublexp/double_xp_potion_farmeur"
-    },
-    "double_xp_potion_guerrier": {
-      "textures": "textures/items/doublexp/double_xp_potion_guerrier"
-    },
-    "double_xp_potion_mineur": {
-      "textures": "textures/items/doublexp/double_xp_potion_mineur"
-    },
-    "double_xp_potion_pecheur": {
-      "textures": "textures/items/doublexp/double_xp_potion_pecheur"
-    },
-    "double_xp_potion_terrassier": {
-      "textures": "textures/items/doublexp/double_xp_potion_terrassier"
-    },
-    "dynamite": {
-      "textures": "textures/items/item/dynamite"
-    },
-    "effects_stick": {
-      "textures": "textures/items/stick/effects_stick"
-    },
-    "ender_berry": {
-      "textures": "textures/items/end/ender_berry"
-    },
-    "enderman_eye": {
-      "textures": "textures/items/item/enderman_eye"
-    },
-    "enderman_gemme": {
-      "textures": "textures/items/item/enderman_gemme"
-    },
-    "eucalyptus_bark": {
-      "textures": "textures/items/wood_bark/eucalyptus_bark"
-    },
-    "evolving_axe_1": {
-      "textures": "textures/items/evolving/axe_1"
-    },
-    "evolving_axe_10": {
-      "textures": "textures/items/evolving/axe_10"
-    },
-    "evolving_axe_2": {
-      "textures": "textures/items/evolving/axe_2"
-    },
-    "evolving_axe_3": {
-      "textures": "textures/items/evolving/axe_3"
-    },
-    "evolving_axe_4": {
-      "textures": "textures/items/evolving/axe_4"
-    },
-    "evolving_axe_5": {
-      "textures": "textures/items/evolving/axe_5"
-    },
-    "evolving_axe_6": {
-      "textures": "textures/items/evolving/axe_6"
-    },
-    "evolving_axe_7": {
-      "textures": "textures/items/evolving/axe_7"
-    },
-    "evolving_axe_8": {
-      "textures": "textures/items/evolving/axe_8"
-    },
-    "evolving_axe_9": {
-      "textures": "textures/items/evolving/axe_9"
-    },
-    "evolving_fishing_rod_1": {
-      "textures": "textures/items/evolving/fishing_rod_1"
-    },
-    "evolving_fishing_rod_10": {
-      "textures": "textures/items/evolving/fishing_rod_10"
-    },
-    "evolving_fishing_rod_2": {
-      "textures": "textures/items/evolving/fishing_rod_2"
-    },
-    "evolving_fishing_rod_3": {
-      "textures": "textures/items/evolving/fishing_rod_3"
-    },
-    "evolving_fishing_rod_4": {
-      "textures": "textures/items/evolving/fishing_rod_4"
-    },
-    "evolving_fishing_rod_5": {
-      "textures": "textures/items/evolving/fishing_rod_5"
-    },
-    "evolving_fishing_rod_6": {
-      "textures": "textures/items/evolving/fishing_rod_6"
-    },
-    "evolving_fishing_rod_7": {
-      "textures": "textures/items/evolving/fishing_rod_7"
-    },
-    "evolving_fishing_rod_8": {
-      "textures": "textures/items/evolving/fishing_rod_8"
-    },
-    "evolving_fishing_rod_9": {
-      "textures": "textures/items/evolving/fishing_rod_9"
-    },
-    "evolving_pickaxe_1": {
-      "textures": "textures/items/evolving/pickaxe_1"
-    },
-    "evolving_pickaxe_10": {
-      "textures": "textures/items/evolving/pickaxe_10"
-    },
-    "evolving_pickaxe_2": {
-      "textures": "textures/items/evolving/pickaxe_2"
-    },
-    "evolving_pickaxe_3": {
-      "textures": "textures/items/evolving/pickaxe_3"
-    },
-    "evolving_pickaxe_4": {
-      "textures": "textures/items/evolving/pickaxe_4"
-    },
-    "evolving_pickaxe_5": {
-      "textures": "textures/items/evolving/pickaxe_5"
-    },
-    "evolving_pickaxe_6": {
-      "textures": "textures/items/evolving/pickaxe_6"
-    },
-    "evolving_pickaxe_7": {
-      "textures": "textures/items/evolving/pickaxe_7"
-    },
-    "evolving_pickaxe_8": {
-      "textures": "textures/items/evolving/pickaxe_8"
-    },
-    "evolving_pickaxe_9": {
-      "textures": "textures/items/evolving/pickaxe_9"
-    },
-    "evolving_shovel_1": {
-      "textures": "textures/items/evolving/shovel_1"
-    },
-    "evolving_shovel_10": {
-      "textures": "textures/items/evolving/shovel_10"
-    },
-    "evolving_shovel_2": {
-      "textures": "textures/items/evolving/shovel_2"
-    },
-    "evolving_shovel_3": {
-      "textures": "textures/items/evolving/shovel_3"
-    },
-    "evolving_shovel_4": {
-      "textures": "textures/items/evolving/shovel_4"
-    },
-    "evolving_shovel_5": {
-      "textures": "textures/items/evolving/shovel_5"
-    },
-    "evolving_shovel_6": {
-      "textures": "textures/items/evolving/shovel_6"
-    },
-    "evolving_shovel_7": {
-      "textures": "textures/items/evolving/shovel_7"
-    },
-    "evolving_shovel_8": {
-      "textures": "textures/items/evolving/shovel_8"
-    },
-    "evolving_shovel_9": {
-      "textures": "textures/items/evolving/shovel_9"
-    },
-    "evolving_sword_1": {
-      "textures": "textures/items/evolving/sword_1"
-    },
-    "evolving_sword_10": {
-      "textures": "textures/items/evolving/sword_10"
-    },
-    "evolving_sword_2": {
-      "textures": "textures/items/evolving/sword_2"
-    },
-    "evolving_sword_3": {
-      "textures": "textures/items/evolving/sword_3"
-    },
-    "evolving_sword_4": {
-      "textures": "textures/items/evolving/sword_4"
-    },
-    "evolving_sword_5": {
-      "textures": "textures/items/evolving/sword_5"
-    },
-    "evolving_sword_6": {
-      "textures": "textures/items/evolving/sword_6"
-    },
-    "evolving_sword_7": {
-      "textures": "textures/items/evolving/sword_7"
-    },
-    "evolving_sword_8": {
-      "textures": "textures/items/evolving/sword_8"
-    },
-    "evolving_sword_9": {
-      "textures": "textures/items/evolving/sword_9"
-    },
-    "extend_wand_amethyste": {
-      "textures": "textures/items/item/extend_wand_amethyste"
-    },
-    "extend_wand_onyx": {
-      "textures": "textures/items/item/extend_wand_onyx"
-    },
-    "extend_wand_rubis": {
-      "textures": "textures/items/item/extend_wand_rubis"
-    },
-    "faction_totem": {
-      "textures": "textures/items/item/faction_totem"
-    },
-    "farm_boots": {
-      "textures": "textures/items/armors/farm_boots"
-    },
-    "farm_chestplate": {
-      "textures": "textures/items/armors/farm_chestplate"
-    },
-    "farm_evo_10_boots": {
-      "textures": "textures/items/armors/farm_evo_10_boots"
-    },
-    "farm_evo_10_chestplate": {
-      "textures": "textures/items/armors/farm_evo_10_chestplate"
-    },
-    "farm_evo_10_helmet": {
-      "textures": "textures/items/armors/farm_evo_10_helmet"
-    },
-    "farm_evo_10_leggings": {
-      "textures": "textures/items/armors/farm_evo_10_leggings"
-    },
-    "farm_evo_1_boots": {
-      "textures": "textures/items/armors/farm_evo_1_boots"
-    },
-    "farm_evo_1_chestplate": {
-      "textures": "textures/items/armors/farm_evo_1_chestplate"
-    },
-    "farm_evo_1_helmet": {
-      "textures": "textures/items/armors/farm_evo_1_helmet"
-    },
-    "farm_evo_1_leggings": {
-      "textures": "textures/items/armors/farm_evo_1_leggings"
-    },
-    "farm_evo_2_boots": {
-      "textures": "textures/items/armors/farm_evo_2_boots"
-    },
-    "farm_evo_2_chestplate": {
-      "textures": "textures/items/armors/farm_evo_2_chestplate"
-    },
-    "farm_evo_2_helmet": {
-      "textures": "textures/items/armors/farm_evo_2_helmet"
-    },
-    "farm_evo_2_leggings": {
-      "textures": "textures/items/armors/farm_evo_2_leggings"
-    },
-    "farm_evo_3_boots": {
-      "textures": "textures/items/armors/farm_evo_3_boots"
-    },
-    "farm_evo_3_chestplate": {
-      "textures": "textures/items/armors/farm_evo_3_chestplate"
-    },
-    "farm_evo_3_helmet": {
-      "textures": "textures/items/armors/farm_evo_3_helmet"
-    },
-    "farm_evo_3_leggings": {
-      "textures": "textures/items/armors/farm_evo_3_leggings"
-    },
-    "farm_evo_4_boots": {
-      "textures": "textures/items/armors/farm_evo_4_boots"
-    },
-    "farm_evo_4_chestplate": {
-      "textures": "textures/items/armors/farm_evo_4_chestplate"
-    },
-    "farm_evo_4_helmet": {
-      "textures": "textures/items/armors/farm_evo_4_helmet"
-    },
-    "farm_evo_4_leggings": {
-      "textures": "textures/items/armors/farm_evo_4_leggings"
-    },
-    "farm_evo_5_boots": {
-      "textures": "textures/items/armors/farm_evo_5_boots"
-    },
-    "farm_evo_5_chestplate": {
-      "textures": "textures/items/armors/farm_evo_5_chestplate"
-    },
-    "farm_evo_5_helmet": {
-      "textures": "textures/items/armors/farm_evo_5_helmet"
-    },
-    "farm_evo_5_leggings": {
-      "textures": "textures/items/armors/farm_evo_5_leggings"
-    },
-    "farm_evo_6_boots": {
-      "textures": "textures/items/armors/farm_evo_6_boots"
-    },
-    "farm_evo_6_chestplate": {
-      "textures": "textures/items/armors/farm_evo_6_chestplate"
-    },
-    "farm_evo_6_helmet": {
-      "textures": "textures/items/armors/farm_evo_6_helmet"
-    },
-    "farm_evo_6_leggings": {
-      "textures": "textures/items/armors/farm_evo_6_leggings"
-    },
-    "farm_evo_7_boots": {
-      "textures": "textures/items/armors/farm_evo_7_boots"
-    },
-    "farm_evo_7_chestplate": {
-      "textures": "textures/items/armors/farm_evo_7_chestplate"
-    },
-    "farm_evo_7_helmet": {
-      "textures": "textures/items/armors/farm_evo_7_helmet"
-    },
-    "farm_evo_7_leggings": {
-      "textures": "textures/items/armors/farm_evo_7_leggings"
-    },
-    "farm_evo_8_boots": {
-      "textures": "textures/items/armors/farm_evo_8_boots"
-    },
-    "farm_evo_8_chestplate": {
-      "textures": "textures/items/armors/farm_evo_8_chestplate"
-    },
-    "farm_evo_8_helmet": {
-      "textures": "textures/items/armors/farm_evo_8_helmet"
-    },
-    "farm_evo_8_leggings": {
-      "textures": "textures/items/armors/farm_evo_8_leggings"
-    },
-    "farm_evo_9_boots": {
-      "textures": "textures/items/armors/farm_evo_9_boots"
-    },
-    "farm_evo_9_chestplate": {
-      "textures": "textures/items/armors/farm_evo_9_chestplate"
-    },
-    "farm_evo_9_helmet": {
-      "textures": "textures/items/armors/farm_evo_9_helmet"
-    },
-    "farm_evo_9_leggings": {
-      "textures": "textures/items/armors/farm_evo_9_leggings"
-    },
-    "farm_helmet": {
-      "textures": "textures/items/armors/farm_helmet"
-    },
-    "farm_leggings": {
-      "textures": "textures/items/armors/farm_leggings"
-    },
-    "fly_paper_10m": {
-      "textures": "textures/items/flypaper/fly_paper_10m"
-    },
-    "fly_paper_1h": {
-      "textures": "textures/items/flypaper/fly_paper_1h"
-    },
-    "fly_paper_30m": {
-      "textures": "textures/items/flypaper/fly_paper_30m"
-    },
-    "football": {
-      "textures": "textures/items/item/football"
-    },
-    "foudre_stick": {
-      "textures": "textures/items/stick/foudre_stick"
-    },
-    "freeze_stick": {
-      "textures": "textures/items/stick/freeze_stick"
-    },
-    "gem_cheque": {
-      "textures": "textures/items/item/gem_cheque"
-    },
-    "god_of_stick": {
-      "textures": "textures/items/stick/god_of_stick"
-    },
-    "golden_fish": {
-      "textures": "textures/items/fish/golden_fish"
-    },
-    "goldfish": {
-      "textures": "textures/items/fish/goldfish"
-    },
-    "healing_heart": {
-      "textures": "textures/items/item/healing_heart"
-    },
-    "hickory_bark": {
-      "textures": "textures/items/wood_bark/hickory_bark"
-    },
-    "kart": {
-      "textures": "textures/items/item/kart"
-    },
-    "key_commun": {
-      "textures": "textures/items/key/key_commun"
-    },
-    "key_epic": {
-      "textures": "textures/items/key/key_epic"
-    },
-    "key_farm": {
-      "textures": "textures/items/key/key_farm"
-    },
-    "key_legendary": {
-      "textures": "textures/items/key/key_legendary"
-    },
-    "key_rare": {
-      "textures": "textures/items/key/key_rare"
-    },
-    "linesia_abyss_pearl": {
-      "textures": "textures/items/rare/abyss_pearl"
-    },
-    "linesia_amber_tear": {
-      "textures": "textures/items/rare/amber_tear"
-    },
-    "linesia_antique_shard": {
-      "textures": "textures/items/rare/antique_shard"
-    },
-    "linesia_colossus_shard": {
-      "textures": "textures/items/rare/colossus_shard"
-    },
-    "linesia_crop_gem_beetroot": {
-      "textures": "textures/items/farm/crop_gem_beetroot"
-    },
-    "linesia_crop_gem_carrot": {
-      "textures": "textures/items/farm/crop_gem_carrot"
-    },
-    "linesia_crop_gem_chorus": {
-      "textures": "textures/items/farm/crop_gem_chorus"
-    },
-    "linesia_crop_gem_ender_berry": {
-      "textures": "textures/items/farm/crop_gem_ender_berry"
-    },
-    "linesia_crop_gem_melon": {
-      "textures": "textures/items/farm/crop_gem_melon"
-    },
-    "linesia_crop_gem_nether_wart": {
-      "textures": "textures/items/farm/crop_gem_nether_wart"
-    },
-    "linesia_crop_gem_potato": {
-      "textures": "textures/items/farm/crop_gem_potato"
-    },
-    "linesia_crop_gem_pumpkin": {
-      "textures": "textures/items/farm/crop_gem_pumpkin"
-    },
-    "linesia_crop_gem_void_bloom": {
-      "textures": "textures/items/farm/crop_gem_void_bloom"
-    },
-    "linesia_crop_gem_wheat": {
-      "textures": "textures/items/farm/crop_gem_wheat"
-    },
-    "linesia_dungeon_blood_vial": {
-      "textures": "textures/items/dungeon/blood_vial"
-    },
-    "linesia_dungeon_cookie": {
-      "textures": "textures/items/dungeon/cookie"
-    },
-    "linesia_dungeon_cursed_bone": {
-      "textures": "textures/items/dungeon/cursed_bone"
-    },
-    "linesia_dungeon_pumpkin_bomb": {
-      "textures": "textures/items/dungeon/pumpkin_bomb"
-    },
-    "linesia_dungeon_wisp": {
-      "textures": "textures/items/dungeon/wisp"
-    },
-    "linesia_energy_cell": {
-      "textures": "textures/items/energy/cell"
-    },
-    "linesia_energy_cell_fragment": {
-      "textures": "textures/items/energy/cell_fragment"
-    },
-    "linesia_energy_circuit": {
-      "textures": "textures/items/energy/circuit"
-    },
-    "linesia_energy_circuit_fragment": {
-      "textures": "textures/items/energy/circuit_fragment"
-    },
-    "linesia_energy_module_efficiency": {
-      "textures": "textures/items/energy/module_efficiency"
-    },
-    "linesia_energy_module_fortune": {
-      "textures": "textures/items/energy/module_fortune"
-    },
-    "linesia_energy_module_range": {
-      "textures": "textures/items/energy/module_range"
-    },
-    "linesia_energy_module_sell": {
-      "textures": "textures/items/energy/module_sell"
-    },
-    "linesia_energy_module_speed": {
-      "textures": "textures/items/energy/module_speed"
-    },
-    "linesia_energy_rubber": {
-      "textures": "textures/items/energy/rubber"
-    },
-    "linesia_energy_sap": {
-      "textures": "textures/items/energy/sap"
-    },
-    "linesia_energy_wrench": {
-      "textures": "textures/items/energy/wrench"
-    },
-    "linesia_faction_standard": {
-      "textures": "textures/items/faction/standard"
-    },
-    "linesia_fish_ablette": {
-      "textures": "textures/items/fish/ablette"
-    },
-    "linesia_fish_anguille": {
-      "textures": "textures/items/fish/anguille"
-    },
-    "linesia_fish_barbeau": {
-      "textures": "textures/items/fish/barbeau"
-    },
-    "linesia_fish_calmar": {
-      "textures": "textures/items/fish/calmar"
-    },
-    "linesia_fish_carp": {
-      "textures": "textures/items/fish/carp"
-    },
-    "linesia_fish_carpe_astrale": {
-      "textures": "textures/items/fish/carpe_astrale"
-    },
-    "linesia_fish_chirurgien": {
-      "textures": "textures/items/fish/chirurgien"
-    },
-    "linesia_fish_coelacanthe": {
-      "textures": "textures/items/fish/coelacanthe"
-    },
-    "linesia_fish_congre": {
-      "textures": "textures/items/fish/congre"
-    },
-    "linesia_fish_crabe_des_neiges": {
-      "textures": "textures/items/fish/crabe_des_neiges"
-    },
-    "linesia_fish_crabe_vert": {
-      "textures": "textures/items/fish/crabe_vert"
-    },
-    "linesia_fish_demoiselle": {
-      "textures": "textures/items/fish/demoiselle"
-    },
-    "linesia_fish_ecrevisse": {
-      "textures": "textures/items/fish/ecrevisse"
-    },
-    "linesia_fish_espadon": {
-      "textures": "textures/items/fish/espadon"
-    },
-    "linesia_fish_esturgeon": {
-      "textures": "textures/items/fish/esturgeon"
-    },
-    "linesia_fish_fletan": {
-      "textures": "textures/items/fish/fletan"
-    },
-    "linesia_fish_gardon": {
-      "textures": "textures/items/fish/gardon"
-    },
-    "linesia_fish_golden_fish": {
-      "textures": "textures/items/fish/golden_fish"
-    },
-    "linesia_fish_goldfish": {
-      "textures": "textures/items/fish/goldfish"
-    },
-    "linesia_fish_goujon": {
-      "textures": "textures/items/fish/goujon"
-    },
-    "linesia_fish_homard": {
-      "textures": "textures/items/fish/homard"
-    },
-    "linesia_fish_kraken": {
-      "textures": "textures/items/fish/kraken"
-    },
-    "linesia_fish_leviathan": {
-      "textures": "textures/items/fish/leviathan"
-    },
-    "linesia_fish_lotte": {
-      "textures": "textures/items/fish/lotte"
-    },
-    "linesia_fish_magma_fish": {
-      "textures": "textures/items/fish/magma_fish"
-    },
-    "linesia_fish_merou": {
-      "textures": "textures/items/fish/merou"
-    },
-    "linesia_fish_morue": {
-      "textures": "textures/items/fish/morue"
-    },
-    "linesia_fish_murene": {
-      "textures": "textures/items/fish/murene"
-    },
-    "linesia_fish_napoleon": {
-      "textures": "textures/items/fish/napoleon"
-    },
-    "linesia_fish_omble": {
-      "textures": "textures/items/fish/omble"
-    },
-    "linesia_fish_ombre": {
-      "textures": "textures/items/fish/ombre"
-    },
-    "linesia_fish_perch": {
-      "textures": "textures/items/fish/perch"
-    },
-    "linesia_fish_piranha": {
-      "textures": "textures/items/fish/piranha"
-    },
-    "linesia_fish_poisson_aveugle": {
-      "textures": "textures/items/fish/poisson_aveugle"
-    },
-    "linesia_fish_poisson_chat": {
-      "textures": "textures/items/fish/poisson_chat"
-    },
-    "linesia_fish_poisson_clown": {
-      "textures": "textures/items/fish/poisson_clown"
-    },
-    "linesia_fish_poisson_de_cendre": {
-      "textures": "textures/items/fish/poisson_de_cendre"
-    },
-    "linesia_fish_poisson_de_cristal": {
-      "textures": "textures/items/fish/poisson_de_cristal"
-    },
-    "linesia_fish_poisson_de_sel": {
-      "textures": "textures/items/fish/poisson_de_sel"
-    },
-    "linesia_fish_poisson_de_soufre": {
-      "textures": "textures/items/fish/poisson_de_soufre"
-    },
-    "linesia_fish_poisson_du_neant": {
-      "textures": "textures/items/fish/poisson_du_neant"
-    },
-    "linesia_fish_poisson_lanterne": {
-      "textures": "textures/items/fish/poisson_lanterne"
-    },
-    "linesia_fish_poisson_lune": {
-      "textures": "textures/items/fish/poisson_lune"
-    },
-    "linesia_fish_poulpe": {
-      "textures": "textures/items/fish/poulpe"
-    },
-    "linesia_fish_raie_aigle": {
-      "textures": "textures/items/fish/raie_aigle"
-    },
-    "linesia_fish_red_shrooma": {
-      "textures": "textures/items/fish/red_shrooma"
-    },
-    "linesia_fish_requin_abyssal": {
-      "textures": "textures/items/fish/requin_abyssal"
-    },
-    "linesia_fish_rock_fish": {
-      "textures": "textures/items/fish/rock_fish"
-    },
-    "linesia_fish_saumon": {
-      "textures": "textures/items/fish/saumon"
-    },
-    "linesia_fish_serpent_de_mer": {
-      "textures": "textures/items/fish/serpent_de_mer"
-    },
-    "linesia_fish_silure": {
-      "textures": "textures/items/fish/silure"
-    },
-    "linesia_fish_tanche": {
-      "textures": "textures/items/fish/tanche"
-    },
-    "linesia_fish_thon": {
-      "textures": "textures/items/fish/thon"
-    },
-    "linesia_fish_truite": {
-      "textures": "textures/items/fish/truite"
-    },
-    "linesia_fish_vairon": {
-      "textures": "textures/items/fish/vairon"
-    },
-    "linesia_geode_crystal": {
-      "textures": "textures/items/rare/geode_crystal"
-    },
-    "linesia_golden_horn": {
-      "textures": "textures/items/rare/golden_horn"
-    },
-    "linesia_golden_sheaf": {
-      "textures": "textures/items/farm/golden_sheaf"
-    },
-    "linesia_onyx_seed": {
-      "textures": "textures/items/farm/onyx_seed"
-    },
-    "linesia_replay_back": {
-      "textures": "textures/items/replay/back"
-    },
-    "linesia_replay_camera": {
-      "textures": "textures/items/replay/camera"
-    },
-    "linesia_replay_events": {
-      "textures": "textures/items/replay/events"
-    },
-    "linesia_replay_exit": {
-      "textures": "textures/items/replay/exit"
-    },
-    "linesia_replay_forward": {
-      "textures": "textures/items/replay/forward"
-    },
-    "linesia_replay_menu": {
-      "textures": "textures/items/replay/menu"
-    },
-    "linesia_replay_pause": {
-      "textures": "textures/items/replay/pause"
-    },
-    "linesia_replay_play": {
-      "textures": "textures/items/replay/play"
-    },
-    "linesia_replay_players": {
-      "textures": "textures/items/replay/players"
-    },
-    "linesia_replay_speed": {
-      "textures": "textures/items/replay/speed"
-    },
-    "linesia_sapling_arbremonde": {
-      "textures": "textures/blocks/world/grove/arbremonde/sapling"
-    },
-    "linesia_sapling_astral": {
-      "textures": "textures/blocks/world/grove/astral/sapling"
-    },
-    "linesia_sapling_bambou": {
-      "textures": "textures/blocks/world/grove/bambou/sapling"
-    },
-    "linesia_sapling_bouleaux": {
-      "textures": "textures/blocks/world/grove/bouleaux/sapling"
-    },
-    "linesia_sapling_brume": {
-      "textures": "textures/blocks/world/grove/brume/sapling"
-    },
-    "linesia_sapling_canopee": {
-      "textures": "textures/blocks/world/grove/canopee/sapling"
-    },
-    "linesia_sapling_cendre": {
-      "textures": "textures/blocks/world/grove/cendre/sapling"
-    },
-    "linesia_sapling_champignon": {
-      "textures": "textures/blocks/world/grove/champignon/sapling"
-    },
-    "linesia_sapling_chenaie": {
-      "textures": "textures/blocks/world/grove/chenaie/sapling"
-    },
-    "linesia_sapling_cristal": {
-      "textures": "textures/blocks/world/grove/cristal/sapling"
-    },
-    "linesia_sapling_cypres": {
-      "textures": "textures/blocks/world/grove/cypres/sapling"
-    },
-    "linesia_sapling_ebene": {
-      "textures": "textures/blocks/world/grove/ebene/sapling"
-    },
-    "linesia_sapling_erabliere": {
-      "textures": "textures/blocks/world/grove/erabliere/sapling"
-    },
-    "linesia_sapling_hameau": {
-      "textures": "textures/blocks/world/grove/hameau/sapling"
-    },
-    "linesia_sapling_mangrove": {
-      "textures": "textures/blocks/world/grove/mangrove/sapling"
-    },
-    "linesia_sapling_neant": {
-      "textures": "textures/blocks/world/grove/neant/sapling"
-    },
-    "linesia_sapling_noyeraie": {
-      "textures": "textures/blocks/world/grove/noyeraie/sapling"
-    },
-    "linesia_sapling_oliveraie": {
-      "textures": "textures/blocks/world/grove/oliveraie/sapling"
-    },
-    "linesia_sapling_ossements": {
-      "textures": "textures/blocks/world/grove/ossements/sapling"
-    },
-    "linesia_sapling_pinede": {
-      "textures": "textures/blocks/world/grove/pinede/sapling"
-    },
-    "linesia_sapling_sakura": {
-      "textures": "textures/blocks/world/grove/sakura/sapling"
-    },
-    "linesia_sapling_sanguine": {
-      "textures": "textures/blocks/world/grove/sanguine/sapling"
-    },
-    "linesia_sapling_saulaie": {
-      "textures": "textures/blocks/world/grove/saulaie/sapling"
-    },
-    "linesia_sapling_sequoias": {
-      "textures": "textures/blocks/world/grove/sequoias/sapling"
-    },
-    "linesia_sapling_taiga": {
-      "textures": "textures/blocks/world/grove/taiga/sapling"
-    },
-    "magma_fish": {
-      "textures": "textures/items/fish/magma_fish"
-    },
-    "mahogany_bark": {
-      "textures": "textures/items/wood_bark/mahogany_bark"
-    },
-    "maple_bark": {
-      "textures": "textures/items/wood_bark/maple_bark"
-    },
-    "onyx_apple": {
-      "textures": "textures/items/apple/onyx_apple"
-    },
-    "onyx_boots": {
-      "textures": "textures/items/armors/onyx_boots"
-    },
-    "onyx_boots_lumineux": {
-      "textures": "textures/items/armors/onyx_boots_lumineux"
-    },
-    "onyx_boots_royal": {
-      "textures": "textures/items/armors/onyx_boots_royal"
-    },
-    "onyx_boots_tenebreux": {
-      "textures": "textures/items/armors/onyx_boots_tenebreux"
-    },
-    "onyx_brisure": {
-      "textures": "textures/items/ingot/onyx_brisure"
-    },
-    "onyx_chestplate": {
-      "textures": "textures/items/armors/onyx_chestplate"
-    },
-    "onyx_chestplate_lumineux": {
-      "textures": "textures/items/armors/onyx_chestplate_lumineux"
-    },
-    "onyx_chestplate_royal": {
-      "textures": "textures/items/armors/onyx_chestplate_royal"
-    },
-    "onyx_chestplate_tenebreux": {
-      "textures": "textures/items/armors/onyx_chestplate_tenebreux"
-    },
-    "onyx_fragement": {
-      "textures": "textures/items/ingot/onyx_fragement"
-    },
-    "onyx_helmet": {
-      "textures": "textures/items/armors/onyx_helmet"
-    },
-    "onyx_helmet_lumineux": {
-      "textures": "textures/items/armors/onyx_helmet_lumineux"
-    },
-    "onyx_helmet_royal": {
-      "textures": "textures/items/armors/onyx_helmet_royal"
-    },
-    "onyx_helmet_tenebreux": {
-      "textures": "textures/items/armors/onyx_helmet_tenebreux"
-    },
-    "onyx_ingot": {
-      "textures": "textures/items/ingot/onyx_ingot"
-    },
-    "onyx_leggings": {
-      "textures": "textures/items/armors/onyx_leggings"
-    },
-    "onyx_leggings_lumineux": {
-      "textures": "textures/items/armors/onyx_leggings_lumineux"
-    },
-    "onyx_leggings_royal": {
-      "textures": "textures/items/armors/onyx_leggings_royal"
-    },
-    "onyx_leggings_tenebreux": {
-      "textures": "textures/items/armors/onyx_leggings_tenebreux"
-    },
-    "onyx_sword": {
-      "textures": "textures/items/sword/onyx_sword"
-    },
-    "perch": {
-      "textures": "textures/items/fish/perch"
-    },
-    "piranha": {
-      "textures": "textures/items/fish/piranha"
-    },
-    "pocket_box": {
-      "textures": "textures/items/pocketbox/pocket_box"
-    },
-    "pterocarpus_bark": {
-      "textures": "textures/items/wood_bark/pterocarpus_bark"
-    },
-    "rain_tree_bark": {
-      "textures": "textures/items/wood_bark/rain_tree_bark"
-    },
-    "red_shrooma": {
-      "textures": "textures/items/fish/red_shrooma"
-    },
-    "repair_stick": {
-      "textures": "textures/items/stick/repair_stick"
-    },
-    "rock_fish": {
-      "textures": "textures/items/fish/rock_fish"
-    },
-    "rosewood_bark": {
-      "textures": "textures/items/wood_bark/rosewood_bark"
-    },
-    "rubis_apple": {
-      "textures": "textures/items/apple/rubis_apple"
-    },
-    "rubis_boots": {
-      "textures": "textures/items/armors/rubis_boots"
-    },
-    "rubis_boots_lumineux": {
-      "textures": "textures/items/armors/rubis_boots_lumineux"
-    },
-    "rubis_boots_royal": {
-      "textures": "textures/items/armors/rubis_boots_royal"
-    },
-    "rubis_boots_tenebreux": {
-      "textures": "textures/items/armors/rubis_boots_tenebreux"
-    },
-    "rubis_chestplate": {
-      "textures": "textures/items/armors/rubis_chestplate"
-    },
-    "rubis_chestplate_lumineux": {
-      "textures": "textures/items/armors/rubis_chestplate_lumineux"
-    },
-    "rubis_chestplate_royal": {
-      "textures": "textures/items/armors/rubis_chestplate_royal"
-    },
-    "rubis_chestplate_tenebreux": {
-      "textures": "textures/items/armors/rubis_chestplate_tenebreux"
-    },
-    "rubis_fishing_rod": {
-      "textures": "textures/items/rubis_fishing_rod"
-    },
-    "rubis_fragement": {
-      "textures": "textures/items/ingot/rubis_fragement"
-    },
-    "rubis_helmet": {
-      "textures": "textures/items/armors/rubis_helmet"
-    },
-    "rubis_helmet_lumineux": {
-      "textures": "textures/items/armors/rubis_helmet_lumineux"
-    },
-    "rubis_helmet_royal": {
-      "textures": "textures/items/armors/rubis_helmet_royal"
-    },
-    "rubis_helmet_tenebreux": {
-      "textures": "textures/items/armors/rubis_helmet_tenebreux"
-    },
-    "rubis_ingot": {
-      "textures": "textures/items/ingot/rubis_ingot"
-    },
-    "rubis_leggings": {
-      "textures": "textures/items/armors/rubis_leggings"
-    },
-    "rubis_leggings_lumineux": {
-      "textures": "textures/items/armors/rubis_leggings_lumineux"
-    },
-    "rubis_leggings_royal": {
-      "textures": "textures/items/armors/rubis_leggings_royal"
-    },
-    "rubis_leggings_tenebreux": {
-      "textures": "textures/items/armors/rubis_leggings_tenebreux"
-    },
-    "rubis_sword": {
-      "textures": "textures/items/sword/rubis_sword"
-    },
-    "sapling_oak": {
-      "textures": "textures/blocks/sapling_oak"
-    },
-    "seedplanter": {
-      "textures": "textures/items/item/seedplanter"
-    },
-    "seedplanter_10": {
-      "textures": "textures/items/item/seedplanter_10"
-    },
-    "seedplanter_2": {
-      "textures": "textures/items/item/seedplanter_2"
-    },
-    "seedplanter_3": {
-      "textures": "textures/items/item/seedplanter_3"
-    },
-    "seedplanter_4": {
-      "textures": "textures/items/item/seedplanter_4"
-    },
-    "seedplanter_5": {
-      "textures": "textures/items/item/seedplanter_5"
-    },
-    "seedplanter_6": {
-      "textures": "textures/items/item/seedplanter_6"
-    },
-    "seedplanter_7": {
-      "textures": "textures/items/item/seedplanter_7"
-    },
-    "seedplanter_8": {
-      "textures": "textures/items/item/seedplanter_8"
-    },
-    "seedplanter_9": {
-      "textures": "textures/items/item/seedplanter_9"
-    },
-    "sell_stick_commun": {
-      "textures": "textures/items/stick/sell_stick_commun"
-    },
-    "sell_stick_epique": {
-      "textures": "textures/items/stick/sell_stick_epique"
-    },
-    "sell_stick_legendaire": {
-      "textures": "textures/items/stick/sell_stick_legendaire"
-    },
-    "sell_stick_rare": {
-      "textures": "textures/items/stick/sell_stick_rare"
-    },
-    "size_stick": {
-      "textures": "textures/items/stick/size_stick"
-    },
-    "softwood_bark": {
-      "textures": "textures/items/wood_bark/softwood_bark"
-    },
-    "steel_ingot": {
-      "textures": "textures/items/ingot/steel_ingot"
-    },
-    "switch_ball": {
-      "textures": "textures/items/item/switch_ball"
-    },
-    "teak_bark": {
-      "textures": "textures/items/wood_bark/teak_bark"
-    },
-    "tp_stick": {
-      "textures": "textures/items/stick/tp_stick"
-    },
-    "view_stick": {
-      "textures": "textures/items/stick/view_stick"
-    },
-    "void_petal": {
-      "textures": "textures/items/end/void_petal"
-    },
-    "voidwood_bark": {
-      "textures": "textures/items/wood_bark/voidwood_bark"
-    },
-    "walnut_bark": {
-      "textures": "textures/items/wood_bark/walnut_bark"
-    },
-    "web_trap": {
-      "textures": "textures/items/item/web_trap"
-    },
-    "worm": {
-      "textures": "textures/items/fish/worm"
-    },
-    "xylia_bark": {
-      "textures": "textures/items/wood_bark/xylia_bark"
-    },
-    "zombie_gemme": {
-      "textures": "textures/items/item/zombie_gemme"
+    "resource_pack_name": "Linesia",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "afzelia_bark": {
+            "textures": "textures/items/wood_bark/afzelia_bark"
+        },
+        "amethyste_apple": {
+            "textures": "textures/items/apple/amethyste_apple"
+        },
+        "amethyste_boots": {
+            "textures": "textures/items/armors/amethyste_boots"
+        },
+        "amethyste_boots_lumineux": {
+            "textures": "textures/items/armors/amethyste_boots_lumineux"
+        },
+        "amethyste_boots_royal": {
+            "textures": "textures/items/armors/amethyste_boots_royal"
+        },
+        "amethyste_boots_tenebreux": {
+            "textures": "textures/items/armors/amethyste_boots_tenebreux"
+        },
+        "amethyste_chestplate": {
+            "textures": "textures/items/armors/amethyste_chestplate"
+        },
+        "amethyste_chestplate_lumineux": {
+            "textures": "textures/items/armors/amethyste_chestplate_lumineux"
+        },
+        "amethyste_chestplate_royal": {
+            "textures": "textures/items/armors/amethyste_chestplate_royal"
+        },
+        "amethyste_chestplate_tenebreux": {
+            "textures": "textures/items/armors/amethyste_chestplate_tenebreux"
+        },
+        "amethyste_helmet": {
+            "textures": "textures/items/armors/amethyste_helmet"
+        },
+        "amethyste_helmet_lumineux": {
+            "textures": "textures/items/armors/amethyste_helmet_lumineux"
+        },
+        "amethyste_helmet_royal": {
+            "textures": "textures/items/armors/amethyste_helmet_royal"
+        },
+        "amethyste_helmet_tenebreux": {
+            "textures": "textures/items/armors/amethyste_helmet_tenebreux"
+        },
+        "amethyste_ingot": {
+            "textures": "textures/items/ingot/amethyste_ingot"
+        },
+        "amethyste_leggings": {
+            "textures": "textures/items/armors/amethyste_leggings"
+        },
+        "amethyste_leggings_lumineux": {
+            "textures": "textures/items/armors/amethyste_leggings_lumineux"
+        },
+        "amethyste_leggings_royal": {
+            "textures": "textures/items/armors/amethyste_leggings_royal"
+        },
+        "amethyste_leggings_tenebreux": {
+            "textures": "textures/items/armors/amethyste_leggings_tenebreux"
+        },
+        "amethyste_sword": {
+            "textures": "textures/items/sword/amethyste_sword"
+        },
+        "antiback_stick": {
+            "textures": "textures/items/stick/antiback_stick"
+        },
+        "antibuild_stick": {
+            "textures": "textures/items/stick/antibuild_stick"
+        },
+        "antiitem_stick": {
+            "textures": "textures/items/stick/antiitem_stick"
+        },
+        "antipearl_stick": {
+            "textures": "textures/items/stick/antipearl_stick"
+        },
+        "ash_bark": {
+            "textures": "textures/items/wood_bark/ash_bark"
+        },
+        "astral_bark": {
+            "textures": "textures/items/wood_bark/astral_bark"
+        },
+        "bump": {
+            "textures": "textures/items/stick/bump"
+        },
+        "carp": {
+            "textures": "textures/items/fish/carp"
+        },
+        "cash": {
+            "textures": "textures/items/item/cash"
+        },
+        "cassia_bark": {
+            "textures": "textures/items/wood_bark/cassia_bark"
+        },
+        "casuarina_bark": {
+            "textures": "textures/items/wood_bark/casuarina_bark"
+        },
+        "cedar_bark": {
+            "textures": "textures/items/wood_bark/cedar_bark"
+        },
+        "chorus_bulb": {
+            "textures": "textures/items/end/chorus_bulb"
+        },
+        "destruction_stick": {
+            "textures": "textures/items/item/destruction_stick"
+        },
+        "diamant_boots": {
+            "textures": "textures/items/diamond_boots"
+        },
+        "diamant_boots_lumineux": {
+            "textures": "textures/items/armors/diamant_boots_lumineux"
+        },
+        "diamant_boots_royal": {
+            "textures": "textures/items/armors/diamant_boots_royal"
+        },
+        "diamant_boots_tenebreux": {
+            "textures": "textures/items/armors/diamant_boots_tenebreux"
+        },
+        "diamant_chestplate": {
+            "textures": "textures/items/diamond_chestplate"
+        },
+        "diamant_chestplate_lumineux": {
+            "textures": "textures/items/armors/diamant_chestplate_lumineux"
+        },
+        "diamant_chestplate_royal": {
+            "textures": "textures/items/armors/diamant_chestplate_royal"
+        },
+        "diamant_chestplate_tenebreux": {
+            "textures": "textures/items/armors/diamant_chestplate_tenebreux"
+        },
+        "diamant_helmet": {
+            "textures": "textures/items/diamond_helmet"
+        },
+        "diamant_helmet_lumineux": {
+            "textures": "textures/items/armors/diamant_helmet_lumineux"
+        },
+        "diamant_helmet_royal": {
+            "textures": "textures/items/armors/diamant_helmet_royal"
+        },
+        "diamant_helmet_tenebreux": {
+            "textures": "textures/items/armors/diamant_helmet_tenebreux"
+        },
+        "diamant_leggings": {
+            "textures": "textures/items/diamond_leggings"
+        },
+        "diamant_leggings_lumineux": {
+            "textures": "textures/items/armors/diamant_leggings_lumineux"
+        },
+        "diamant_leggings_royal": {
+            "textures": "textures/items/armors/diamant_leggings_royal"
+        },
+        "diamant_leggings_tenebreux": {
+            "textures": "textures/items/armors/diamant_leggings_tenebreux"
+        },
+        "diamant_sword": {
+            "textures": "textures/items/diamond_sword"
+        },
+        "double_xp_potion": {
+            "textures": "textures/items/doublexp/double_xp_potion"
+        },
+        "double_xp_potion_bucheron": {
+            "textures": "textures/items/doublexp/double_xp_potion_bucheron"
+        },
+        "double_xp_potion_farmeur": {
+            "textures": "textures/items/doublexp/double_xp_potion_farmeur"
+        },
+        "double_xp_potion_guerrier": {
+            "textures": "textures/items/doublexp/double_xp_potion_guerrier"
+        },
+        "double_xp_potion_mineur": {
+            "textures": "textures/items/doublexp/double_xp_potion_mineur"
+        },
+        "double_xp_potion_pecheur": {
+            "textures": "textures/items/doublexp/double_xp_potion_pecheur"
+        },
+        "double_xp_potion_terrassier": {
+            "textures": "textures/items/doublexp/double_xp_potion_terrassier"
+        },
+        "dynamite": {
+            "textures": "textures/items/item/dynamite"
+        },
+        "effects_stick": {
+            "textures": "textures/items/stick/effects_stick"
+        },
+        "ender_berry": {
+            "textures": "textures/items/end/ender_berry"
+        },
+        "enderman_eye": {
+            "textures": "textures/items/item/enderman_eye"
+        },
+        "enderman_gemme": {
+            "textures": "textures/items/item/enderman_gemme"
+        },
+        "eucalyptus_bark": {
+            "textures": "textures/items/wood_bark/eucalyptus_bark"
+        },
+        "evolving_axe_1": {
+            "textures": "textures/items/evolving/axe_1"
+        },
+        "evolving_axe_10": {
+            "textures": "textures/items/evolving/axe_10"
+        },
+        "evolving_axe_2": {
+            "textures": "textures/items/evolving/axe_2"
+        },
+        "evolving_axe_3": {
+            "textures": "textures/items/evolving/axe_3"
+        },
+        "evolving_axe_4": {
+            "textures": "textures/items/evolving/axe_4"
+        },
+        "evolving_axe_5": {
+            "textures": "textures/items/evolving/axe_5"
+        },
+        "evolving_axe_6": {
+            "textures": "textures/items/evolving/axe_6"
+        },
+        "evolving_axe_7": {
+            "textures": "textures/items/evolving/axe_7"
+        },
+        "evolving_axe_8": {
+            "textures": "textures/items/evolving/axe_8"
+        },
+        "evolving_axe_9": {
+            "textures": "textures/items/evolving/axe_9"
+        },
+        "evolving_fishing_rod_1": {
+            "textures": "textures/items/evolving/fishing_rod_1"
+        },
+        "evolving_fishing_rod_10": {
+            "textures": "textures/items/evolving/fishing_rod_10"
+        },
+        "evolving_fishing_rod_2": {
+            "textures": "textures/items/evolving/fishing_rod_2"
+        },
+        "evolving_fishing_rod_3": {
+            "textures": "textures/items/evolving/fishing_rod_3"
+        },
+        "evolving_fishing_rod_4": {
+            "textures": "textures/items/evolving/fishing_rod_4"
+        },
+        "evolving_fishing_rod_5": {
+            "textures": "textures/items/evolving/fishing_rod_5"
+        },
+        "evolving_fishing_rod_6": {
+            "textures": "textures/items/evolving/fishing_rod_6"
+        },
+        "evolving_fishing_rod_7": {
+            "textures": "textures/items/evolving/fishing_rod_7"
+        },
+        "evolving_fishing_rod_8": {
+            "textures": "textures/items/evolving/fishing_rod_8"
+        },
+        "evolving_fishing_rod_9": {
+            "textures": "textures/items/evolving/fishing_rod_9"
+        },
+        "evolving_pickaxe_1": {
+            "textures": "textures/items/evolving/pickaxe_1"
+        },
+        "evolving_pickaxe_10": {
+            "textures": "textures/items/evolving/pickaxe_10"
+        },
+        "evolving_pickaxe_2": {
+            "textures": "textures/items/evolving/pickaxe_2"
+        },
+        "evolving_pickaxe_3": {
+            "textures": "textures/items/evolving/pickaxe_3"
+        },
+        "evolving_pickaxe_4": {
+            "textures": "textures/items/evolving/pickaxe_4"
+        },
+        "evolving_pickaxe_5": {
+            "textures": "textures/items/evolving/pickaxe_5"
+        },
+        "evolving_pickaxe_6": {
+            "textures": "textures/items/evolving/pickaxe_6"
+        },
+        "evolving_pickaxe_7": {
+            "textures": "textures/items/evolving/pickaxe_7"
+        },
+        "evolving_pickaxe_8": {
+            "textures": "textures/items/evolving/pickaxe_8"
+        },
+        "evolving_pickaxe_9": {
+            "textures": "textures/items/evolving/pickaxe_9"
+        },
+        "evolving_shovel_1": {
+            "textures": "textures/items/evolving/shovel_1"
+        },
+        "evolving_shovel_10": {
+            "textures": "textures/items/evolving/shovel_10"
+        },
+        "evolving_shovel_2": {
+            "textures": "textures/items/evolving/shovel_2"
+        },
+        "evolving_shovel_3": {
+            "textures": "textures/items/evolving/shovel_3"
+        },
+        "evolving_shovel_4": {
+            "textures": "textures/items/evolving/shovel_4"
+        },
+        "evolving_shovel_5": {
+            "textures": "textures/items/evolving/shovel_5"
+        },
+        "evolving_shovel_6": {
+            "textures": "textures/items/evolving/shovel_6"
+        },
+        "evolving_shovel_7": {
+            "textures": "textures/items/evolving/shovel_7"
+        },
+        "evolving_shovel_8": {
+            "textures": "textures/items/evolving/shovel_8"
+        },
+        "evolving_shovel_9": {
+            "textures": "textures/items/evolving/shovel_9"
+        },
+        "evolving_sword_1": {
+            "textures": "textures/items/evolving/sword_1"
+        },
+        "evolving_sword_10": {
+            "textures": "textures/items/evolving/sword_10"
+        },
+        "evolving_sword_2": {
+            "textures": "textures/items/evolving/sword_2"
+        },
+        "evolving_sword_3": {
+            "textures": "textures/items/evolving/sword_3"
+        },
+        "evolving_sword_4": {
+            "textures": "textures/items/evolving/sword_4"
+        },
+        "evolving_sword_5": {
+            "textures": "textures/items/evolving/sword_5"
+        },
+        "evolving_sword_6": {
+            "textures": "textures/items/evolving/sword_6"
+        },
+        "evolving_sword_7": {
+            "textures": "textures/items/evolving/sword_7"
+        },
+        "evolving_sword_8": {
+            "textures": "textures/items/evolving/sword_8"
+        },
+        "evolving_sword_9": {
+            "textures": "textures/items/evolving/sword_9"
+        },
+        "extend_wand_amethyste": {
+            "textures": "textures/items/item/extend_wand_amethyste"
+        },
+        "extend_wand_onyx": {
+            "textures": "textures/items/item/extend_wand_onyx"
+        },
+        "extend_wand_rubis": {
+            "textures": "textures/items/item/extend_wand_rubis"
+        },
+        "faction_totem": {
+            "textures": "textures/items/item/faction_totem"
+        },
+        "farm_boots": {
+            "textures": "textures/items/armors/farm_boots"
+        },
+        "farm_chestplate": {
+            "textures": "textures/items/armors/farm_chestplate"
+        },
+        "farm_evo_10_boots": {
+            "textures": "textures/items/armors/farm_evo_10_boots"
+        },
+        "farm_evo_10_chestplate": {
+            "textures": "textures/items/armors/farm_evo_10_chestplate"
+        },
+        "farm_evo_10_helmet": {
+            "textures": "textures/items/armors/farm_evo_10_helmet"
+        },
+        "farm_evo_10_leggings": {
+            "textures": "textures/items/armors/farm_evo_10_leggings"
+        },
+        "farm_evo_1_boots": {
+            "textures": "textures/items/armors/farm_evo_1_boots"
+        },
+        "farm_evo_1_chestplate": {
+            "textures": "textures/items/armors/farm_evo_1_chestplate"
+        },
+        "farm_evo_1_helmet": {
+            "textures": "textures/items/armors/farm_evo_1_helmet"
+        },
+        "farm_evo_1_leggings": {
+            "textures": "textures/items/armors/farm_evo_1_leggings"
+        },
+        "farm_evo_2_boots": {
+            "textures": "textures/items/armors/farm_evo_2_boots"
+        },
+        "farm_evo_2_chestplate": {
+            "textures": "textures/items/armors/farm_evo_2_chestplate"
+        },
+        "farm_evo_2_helmet": {
+            "textures": "textures/items/armors/farm_evo_2_helmet"
+        },
+        "farm_evo_2_leggings": {
+            "textures": "textures/items/armors/farm_evo_2_leggings"
+        },
+        "farm_evo_3_boots": {
+            "textures": "textures/items/armors/farm_evo_3_boots"
+        },
+        "farm_evo_3_chestplate": {
+            "textures": "textures/items/armors/farm_evo_3_chestplate"
+        },
+        "farm_evo_3_helmet": {
+            "textures": "textures/items/armors/farm_evo_3_helmet"
+        },
+        "farm_evo_3_leggings": {
+            "textures": "textures/items/armors/farm_evo_3_leggings"
+        },
+        "farm_evo_4_boots": {
+            "textures": "textures/items/armors/farm_evo_4_boots"
+        },
+        "farm_evo_4_chestplate": {
+            "textures": "textures/items/armors/farm_evo_4_chestplate"
+        },
+        "farm_evo_4_helmet": {
+            "textures": "textures/items/armors/farm_evo_4_helmet"
+        },
+        "farm_evo_4_leggings": {
+            "textures": "textures/items/armors/farm_evo_4_leggings"
+        },
+        "farm_evo_5_boots": {
+            "textures": "textures/items/armors/farm_evo_5_boots"
+        },
+        "farm_evo_5_chestplate": {
+            "textures": "textures/items/armors/farm_evo_5_chestplate"
+        },
+        "farm_evo_5_helmet": {
+            "textures": "textures/items/armors/farm_evo_5_helmet"
+        },
+        "farm_evo_5_leggings": {
+            "textures": "textures/items/armors/farm_evo_5_leggings"
+        },
+        "farm_evo_6_boots": {
+            "textures": "textures/items/armors/farm_evo_6_boots"
+        },
+        "farm_evo_6_chestplate": {
+            "textures": "textures/items/armors/farm_evo_6_chestplate"
+        },
+        "farm_evo_6_helmet": {
+            "textures": "textures/items/armors/farm_evo_6_helmet"
+        },
+        "farm_evo_6_leggings": {
+            "textures": "textures/items/armors/farm_evo_6_leggings"
+        },
+        "farm_evo_7_boots": {
+            "textures": "textures/items/armors/farm_evo_7_boots"
+        },
+        "farm_evo_7_chestplate": {
+            "textures": "textures/items/armors/farm_evo_7_chestplate"
+        },
+        "farm_evo_7_helmet": {
+            "textures": "textures/items/armors/farm_evo_7_helmet"
+        },
+        "farm_evo_7_leggings": {
+            "textures": "textures/items/armors/farm_evo_7_leggings"
+        },
+        "farm_evo_8_boots": {
+            "textures": "textures/items/armors/farm_evo_8_boots"
+        },
+        "farm_evo_8_chestplate": {
+            "textures": "textures/items/armors/farm_evo_8_chestplate"
+        },
+        "farm_evo_8_helmet": {
+            "textures": "textures/items/armors/farm_evo_8_helmet"
+        },
+        "farm_evo_8_leggings": {
+            "textures": "textures/items/armors/farm_evo_8_leggings"
+        },
+        "farm_evo_9_boots": {
+            "textures": "textures/items/armors/farm_evo_9_boots"
+        },
+        "farm_evo_9_chestplate": {
+            "textures": "textures/items/armors/farm_evo_9_chestplate"
+        },
+        "farm_evo_9_helmet": {
+            "textures": "textures/items/armors/farm_evo_9_helmet"
+        },
+        "farm_evo_9_leggings": {
+            "textures": "textures/items/armors/farm_evo_9_leggings"
+        },
+        "farm_helmet": {
+            "textures": "textures/items/armors/farm_helmet"
+        },
+        "farm_leggings": {
+            "textures": "textures/items/armors/farm_leggings"
+        },
+        "fly_paper_10m": {
+            "textures": "textures/items/flypaper/fly_paper_10m"
+        },
+        "fly_paper_1h": {
+            "textures": "textures/items/flypaper/fly_paper_1h"
+        },
+        "fly_paper_30m": {
+            "textures": "textures/items/flypaper/fly_paper_30m"
+        },
+        "football": {
+            "textures": "textures/items/item/football"
+        },
+        "foudre_stick": {
+            "textures": "textures/items/stick/foudre_stick"
+        },
+        "freeze_stick": {
+            "textures": "textures/items/stick/freeze_stick"
+        },
+        "gem_cheque": {
+            "textures": "textures/items/item/gem_cheque"
+        },
+        "god_of_stick": {
+            "textures": "textures/items/stick/god_of_stick"
+        },
+        "golden_fish": {
+            "textures": "textures/items/fish/golden_fish"
+        },
+        "goldfish": {
+            "textures": "textures/items/fish/goldfish"
+        },
+        "healing_heart": {
+            "textures": "textures/items/item/healing_heart"
+        },
+        "hickory_bark": {
+            "textures": "textures/items/wood_bark/hickory_bark"
+        },
+        "kart": {
+            "textures": "textures/items/item/kart"
+        },
+        "key_commun": {
+            "textures": "textures/items/key/key_commun"
+        },
+        "key_epic": {
+            "textures": "textures/items/key/key_epic"
+        },
+        "key_farm": {
+            "textures": "textures/items/key/key_farm"
+        },
+        "key_legendary": {
+            "textures": "textures/items/key/key_legendary"
+        },
+        "key_rare": {
+            "textures": "textures/items/key/key_rare"
+        },
+        "linesia_abyss_pearl": {
+            "textures": "textures/items/rare/abyss_pearl"
+        },
+        "linesia_amber_tear": {
+            "textures": "textures/items/rare/amber_tear"
+        },
+        "linesia_antique_shard": {
+            "textures": "textures/items/rare/antique_shard"
+        },
+        "linesia_colossus_shard": {
+            "textures": "textures/items/rare/colossus_shard"
+        },
+        "linesia_crop_gem_beetroot": {
+            "textures": "textures/items/farm/crop_gem_beetroot"
+        },
+        "linesia_crop_gem_carrot": {
+            "textures": "textures/items/farm/crop_gem_carrot"
+        },
+        "linesia_crop_gem_chorus": {
+            "textures": "textures/items/farm/crop_gem_chorus"
+        },
+        "linesia_crop_gem_ender_berry": {
+            "textures": "textures/items/farm/crop_gem_ender_berry"
+        },
+        "linesia_crop_gem_melon": {
+            "textures": "textures/items/farm/crop_gem_melon"
+        },
+        "linesia_crop_gem_nether_wart": {
+            "textures": "textures/items/farm/crop_gem_nether_wart"
+        },
+        "linesia_crop_gem_potato": {
+            "textures": "textures/items/farm/crop_gem_potato"
+        },
+        "linesia_crop_gem_pumpkin": {
+            "textures": "textures/items/farm/crop_gem_pumpkin"
+        },
+        "linesia_crop_gem_void_bloom": {
+            "textures": "textures/items/farm/crop_gem_void_bloom"
+        },
+        "linesia_crop_gem_wheat": {
+            "textures": "textures/items/farm/crop_gem_wheat"
+        },
+        "linesia_dungeon_blood_vial": {
+            "textures": "textures/items/dungeon/blood_vial"
+        },
+        "linesia_dungeon_cookie": {
+            "textures": "textures/items/dungeon/cookie"
+        },
+        "linesia_dungeon_cursed_bone": {
+            "textures": "textures/items/dungeon/cursed_bone"
+        },
+        "linesia_dungeon_pumpkin_bomb": {
+            "textures": "textures/items/dungeon/pumpkin_bomb"
+        },
+        "linesia_dungeon_wisp": {
+            "textures": "textures/items/dungeon/wisp"
+        },
+        "linesia_faction_standard": {
+            "textures": "textures/items/faction/standard"
+        },
+        "linesia_fish_ablette": {
+            "textures": "textures/items/fish/ablette"
+        },
+        "linesia_fish_anguille": {
+            "textures": "textures/items/fish/anguille"
+        },
+        "linesia_fish_barbeau": {
+            "textures": "textures/items/fish/barbeau"
+        },
+        "linesia_fish_calmar": {
+            "textures": "textures/items/fish/calmar"
+        },
+        "linesia_fish_carp": {
+            "textures": "textures/items/fish/carp"
+        },
+        "linesia_fish_carpe_astrale": {
+            "textures": "textures/items/fish/carpe_astrale"
+        },
+        "linesia_fish_chirurgien": {
+            "textures": "textures/items/fish/chirurgien"
+        },
+        "linesia_fish_coelacanthe": {
+            "textures": "textures/items/fish/coelacanthe"
+        },
+        "linesia_fish_congre": {
+            "textures": "textures/items/fish/congre"
+        },
+        "linesia_fish_crabe_des_neiges": {
+            "textures": "textures/items/fish/crabe_des_neiges"
+        },
+        "linesia_fish_crabe_vert": {
+            "textures": "textures/items/fish/crabe_vert"
+        },
+        "linesia_fish_demoiselle": {
+            "textures": "textures/items/fish/demoiselle"
+        },
+        "linesia_fish_ecrevisse": {
+            "textures": "textures/items/fish/ecrevisse"
+        },
+        "linesia_fish_espadon": {
+            "textures": "textures/items/fish/espadon"
+        },
+        "linesia_fish_esturgeon": {
+            "textures": "textures/items/fish/esturgeon"
+        },
+        "linesia_fish_fletan": {
+            "textures": "textures/items/fish/fletan"
+        },
+        "linesia_fish_gardon": {
+            "textures": "textures/items/fish/gardon"
+        },
+        "linesia_fish_golden_fish": {
+            "textures": "textures/items/fish/golden_fish"
+        },
+        "linesia_fish_goldfish": {
+            "textures": "textures/items/fish/goldfish"
+        },
+        "linesia_fish_goujon": {
+            "textures": "textures/items/fish/goujon"
+        },
+        "linesia_fish_homard": {
+            "textures": "textures/items/fish/homard"
+        },
+        "linesia_fish_kraken": {
+            "textures": "textures/items/fish/kraken"
+        },
+        "linesia_fish_leviathan": {
+            "textures": "textures/items/fish/leviathan"
+        },
+        "linesia_fish_lotte": {
+            "textures": "textures/items/fish/lotte"
+        },
+        "linesia_fish_magma_fish": {
+            "textures": "textures/items/fish/magma_fish"
+        },
+        "linesia_fish_merou": {
+            "textures": "textures/items/fish/merou"
+        },
+        "linesia_fish_morue": {
+            "textures": "textures/items/fish/morue"
+        },
+        "linesia_fish_murene": {
+            "textures": "textures/items/fish/murene"
+        },
+        "linesia_fish_napoleon": {
+            "textures": "textures/items/fish/napoleon"
+        },
+        "linesia_fish_omble": {
+            "textures": "textures/items/fish/omble"
+        },
+        "linesia_fish_ombre": {
+            "textures": "textures/items/fish/ombre"
+        },
+        "linesia_fish_perch": {
+            "textures": "textures/items/fish/perch"
+        },
+        "linesia_fish_piranha": {
+            "textures": "textures/items/fish/piranha"
+        },
+        "linesia_fish_poisson_aveugle": {
+            "textures": "textures/items/fish/poisson_aveugle"
+        },
+        "linesia_fish_poisson_chat": {
+            "textures": "textures/items/fish/poisson_chat"
+        },
+        "linesia_fish_poisson_clown": {
+            "textures": "textures/items/fish/poisson_clown"
+        },
+        "linesia_fish_poisson_de_cendre": {
+            "textures": "textures/items/fish/poisson_de_cendre"
+        },
+        "linesia_fish_poisson_de_cristal": {
+            "textures": "textures/items/fish/poisson_de_cristal"
+        },
+        "linesia_fish_poisson_de_sel": {
+            "textures": "textures/items/fish/poisson_de_sel"
+        },
+        "linesia_fish_poisson_de_soufre": {
+            "textures": "textures/items/fish/poisson_de_soufre"
+        },
+        "linesia_fish_poisson_du_neant": {
+            "textures": "textures/items/fish/poisson_du_neant"
+        },
+        "linesia_fish_poisson_lanterne": {
+            "textures": "textures/items/fish/poisson_lanterne"
+        },
+        "linesia_fish_poisson_lune": {
+            "textures": "textures/items/fish/poisson_lune"
+        },
+        "linesia_fish_poulpe": {
+            "textures": "textures/items/fish/poulpe"
+        },
+        "linesia_fish_raie_aigle": {
+            "textures": "textures/items/fish/raie_aigle"
+        },
+        "linesia_fish_red_shrooma": {
+            "textures": "textures/items/fish/red_shrooma"
+        },
+        "linesia_fish_requin_abyssal": {
+            "textures": "textures/items/fish/requin_abyssal"
+        },
+        "linesia_fish_rock_fish": {
+            "textures": "textures/items/fish/rock_fish"
+        },
+        "linesia_fish_saumon": {
+            "textures": "textures/items/fish/saumon"
+        },
+        "linesia_fish_serpent_de_mer": {
+            "textures": "textures/items/fish/serpent_de_mer"
+        },
+        "linesia_fish_silure": {
+            "textures": "textures/items/fish/silure"
+        },
+        "linesia_fish_tanche": {
+            "textures": "textures/items/fish/tanche"
+        },
+        "linesia_fish_thon": {
+            "textures": "textures/items/fish/thon"
+        },
+        "linesia_fish_truite": {
+            "textures": "textures/items/fish/truite"
+        },
+        "linesia_fish_vairon": {
+            "textures": "textures/items/fish/vairon"
+        },
+        "linesia_geode_crystal": {
+            "textures": "textures/items/rare/geode_crystal"
+        },
+        "linesia_golden_horn": {
+            "textures": "textures/items/rare/golden_horn"
+        },
+        "linesia_golden_sheaf": {
+            "textures": "textures/items/farm/golden_sheaf"
+        },
+        "linesia_onyx_seed": {
+            "textures": "textures/items/farm/onyx_seed"
+        },
+        "linesia_replay_back": {
+            "textures": "textures/items/replay/back"
+        },
+        "linesia_replay_camera": {
+            "textures": "textures/items/replay/camera"
+        },
+        "linesia_replay_events": {
+            "textures": "textures/items/replay/events"
+        },
+        "linesia_replay_exit": {
+            "textures": "textures/items/replay/exit"
+        },
+        "linesia_replay_forward": {
+            "textures": "textures/items/replay/forward"
+        },
+        "linesia_replay_menu": {
+            "textures": "textures/items/replay/menu"
+        },
+        "linesia_replay_pause": {
+            "textures": "textures/items/replay/pause"
+        },
+        "linesia_replay_play": {
+            "textures": "textures/items/replay/play"
+        },
+        "linesia_replay_players": {
+            "textures": "textures/items/replay/players"
+        },
+        "linesia_replay_speed": {
+            "textures": "textures/items/replay/speed"
+        },
+        "linesia_sapling_arbremonde": {
+            "textures": "textures/blocks/world/grove/arbremonde/sapling"
+        },
+        "linesia_sapling_astral": {
+            "textures": "textures/blocks/world/grove/astral/sapling"
+        },
+        "linesia_sapling_bambou": {
+            "textures": "textures/blocks/world/grove/bambou/sapling"
+        },
+        "linesia_sapling_bouleaux": {
+            "textures": "textures/blocks/world/grove/bouleaux/sapling"
+        },
+        "linesia_sapling_brume": {
+            "textures": "textures/blocks/world/grove/brume/sapling"
+        },
+        "linesia_sapling_canopee": {
+            "textures": "textures/blocks/world/grove/canopee/sapling"
+        },
+        "linesia_sapling_cendre": {
+            "textures": "textures/blocks/world/grove/cendre/sapling"
+        },
+        "linesia_sapling_champignon": {
+            "textures": "textures/blocks/world/grove/champignon/sapling"
+        },
+        "linesia_sapling_chenaie": {
+            "textures": "textures/blocks/world/grove/chenaie/sapling"
+        },
+        "linesia_sapling_cristal": {
+            "textures": "textures/blocks/world/grove/cristal/sapling"
+        },
+        "linesia_sapling_cypres": {
+            "textures": "textures/blocks/world/grove/cypres/sapling"
+        },
+        "linesia_sapling_ebene": {
+            "textures": "textures/blocks/world/grove/ebene/sapling"
+        },
+        "linesia_sapling_erabliere": {
+            "textures": "textures/blocks/world/grove/erabliere/sapling"
+        },
+        "linesia_sapling_hameau": {
+            "textures": "textures/blocks/world/grove/hameau/sapling"
+        },
+        "linesia_sapling_mangrove": {
+            "textures": "textures/blocks/world/grove/mangrove/sapling"
+        },
+        "linesia_sapling_neant": {
+            "textures": "textures/blocks/world/grove/neant/sapling"
+        },
+        "linesia_sapling_noyeraie": {
+            "textures": "textures/blocks/world/grove/noyeraie/sapling"
+        },
+        "linesia_sapling_oliveraie": {
+            "textures": "textures/blocks/world/grove/oliveraie/sapling"
+        },
+        "linesia_sapling_ossements": {
+            "textures": "textures/blocks/world/grove/ossements/sapling"
+        },
+        "linesia_sapling_pinede": {
+            "textures": "textures/blocks/world/grove/pinede/sapling"
+        },
+        "linesia_sapling_sakura": {
+            "textures": "textures/blocks/world/grove/sakura/sapling"
+        },
+        "linesia_sapling_sanguine": {
+            "textures": "textures/blocks/world/grove/sanguine/sapling"
+        },
+        "linesia_sapling_saulaie": {
+            "textures": "textures/blocks/world/grove/saulaie/sapling"
+        },
+        "linesia_sapling_sequoias": {
+            "textures": "textures/blocks/world/grove/sequoias/sapling"
+        },
+        "linesia_sapling_taiga": {
+            "textures": "textures/blocks/world/grove/taiga/sapling"
+        },
+        "magma_fish": {
+            "textures": "textures/items/fish/magma_fish"
+        },
+        "mahogany_bark": {
+            "textures": "textures/items/wood_bark/mahogany_bark"
+        },
+        "maple_bark": {
+            "textures": "textures/items/wood_bark/maple_bark"
+        },
+        "onyx_apple": {
+            "textures": "textures/items/apple/onyx_apple"
+        },
+        "onyx_boots": {
+            "textures": "textures/items/armors/onyx_boots"
+        },
+        "onyx_boots_lumineux": {
+            "textures": "textures/items/armors/onyx_boots_lumineux"
+        },
+        "onyx_boots_royal": {
+            "textures": "textures/items/armors/onyx_boots_royal"
+        },
+        "onyx_boots_tenebreux": {
+            "textures": "textures/items/armors/onyx_boots_tenebreux"
+        },
+        "onyx_brisure": {
+            "textures": "textures/items/ingot/onyx_brisure"
+        },
+        "onyx_chestplate": {
+            "textures": "textures/items/armors/onyx_chestplate"
+        },
+        "onyx_chestplate_lumineux": {
+            "textures": "textures/items/armors/onyx_chestplate_lumineux"
+        },
+        "onyx_chestplate_royal": {
+            "textures": "textures/items/armors/onyx_chestplate_royal"
+        },
+        "onyx_chestplate_tenebreux": {
+            "textures": "textures/items/armors/onyx_chestplate_tenebreux"
+        },
+        "onyx_fragement": {
+            "textures": "textures/items/ingot/onyx_fragement"
+        },
+        "onyx_helmet": {
+            "textures": "textures/items/armors/onyx_helmet"
+        },
+        "onyx_helmet_lumineux": {
+            "textures": "textures/items/armors/onyx_helmet_lumineux"
+        },
+        "onyx_helmet_royal": {
+            "textures": "textures/items/armors/onyx_helmet_royal"
+        },
+        "onyx_helmet_tenebreux": {
+            "textures": "textures/items/armors/onyx_helmet_tenebreux"
+        },
+        "onyx_ingot": {
+            "textures": "textures/items/ingot/onyx_ingot"
+        },
+        "onyx_leggings": {
+            "textures": "textures/items/armors/onyx_leggings"
+        },
+        "onyx_leggings_lumineux": {
+            "textures": "textures/items/armors/onyx_leggings_lumineux"
+        },
+        "onyx_leggings_royal": {
+            "textures": "textures/items/armors/onyx_leggings_royal"
+        },
+        "onyx_leggings_tenebreux": {
+            "textures": "textures/items/armors/onyx_leggings_tenebreux"
+        },
+        "onyx_sword": {
+            "textures": "textures/items/sword/onyx_sword"
+        },
+        "perch": {
+            "textures": "textures/items/fish/perch"
+        },
+        "piranha": {
+            "textures": "textures/items/fish/piranha"
+        },
+        "pocket_box": {
+            "textures": "textures/items/pocketbox/pocket_box"
+        },
+        "pterocarpus_bark": {
+            "textures": "textures/items/wood_bark/pterocarpus_bark"
+        },
+        "rain_tree_bark": {
+            "textures": "textures/items/wood_bark/rain_tree_bark"
+        },
+        "red_shrooma": {
+            "textures": "textures/items/fish/red_shrooma"
+        },
+        "repair_stick": {
+            "textures": "textures/items/stick/repair_stick"
+        },
+        "rock_fish": {
+            "textures": "textures/items/fish/rock_fish"
+        },
+        "rosewood_bark": {
+            "textures": "textures/items/wood_bark/rosewood_bark"
+        },
+        "rubis_apple": {
+            "textures": "textures/items/apple/rubis_apple"
+        },
+        "rubis_boots": {
+            "textures": "textures/items/armors/rubis_boots"
+        },
+        "rubis_boots_lumineux": {
+            "textures": "textures/items/armors/rubis_boots_lumineux"
+        },
+        "rubis_boots_royal": {
+            "textures": "textures/items/armors/rubis_boots_royal"
+        },
+        "rubis_boots_tenebreux": {
+            "textures": "textures/items/armors/rubis_boots_tenebreux"
+        },
+        "rubis_chestplate": {
+            "textures": "textures/items/armors/rubis_chestplate"
+        },
+        "rubis_chestplate_lumineux": {
+            "textures": "textures/items/armors/rubis_chestplate_lumineux"
+        },
+        "rubis_chestplate_royal": {
+            "textures": "textures/items/armors/rubis_chestplate_royal"
+        },
+        "rubis_chestplate_tenebreux": {
+            "textures": "textures/items/armors/rubis_chestplate_tenebreux"
+        },
+        "rubis_fishing_rod": {
+            "textures": "textures/items/rubis_fishing_rod"
+        },
+        "rubis_fragement": {
+            "textures": "textures/items/ingot/rubis_fragement"
+        },
+        "rubis_helmet": {
+            "textures": "textures/items/armors/rubis_helmet"
+        },
+        "rubis_helmet_lumineux": {
+            "textures": "textures/items/armors/rubis_helmet_lumineux"
+        },
+        "rubis_helmet_royal": {
+            "textures": "textures/items/armors/rubis_helmet_royal"
+        },
+        "rubis_helmet_tenebreux": {
+            "textures": "textures/items/armors/rubis_helmet_tenebreux"
+        },
+        "rubis_ingot": {
+            "textures": "textures/items/ingot/rubis_ingot"
+        },
+        "rubis_leggings": {
+            "textures": "textures/items/armors/rubis_leggings"
+        },
+        "rubis_leggings_lumineux": {
+            "textures": "textures/items/armors/rubis_leggings_lumineux"
+        },
+        "rubis_leggings_royal": {
+            "textures": "textures/items/armors/rubis_leggings_royal"
+        },
+        "rubis_leggings_tenebreux": {
+            "textures": "textures/items/armors/rubis_leggings_tenebreux"
+        },
+        "rubis_sword": {
+            "textures": "textures/items/sword/rubis_sword"
+        },
+        "sapling_oak": {
+            "textures": "textures/blocks/sapling_oak"
+        },
+        "seedplanter": {
+            "textures": "textures/items/item/seedplanter"
+        },
+        "seedplanter_10": {
+            "textures": "textures/items/item/seedplanter_10"
+        },
+        "seedplanter_2": {
+            "textures": "textures/items/item/seedplanter_2"
+        },
+        "seedplanter_3": {
+            "textures": "textures/items/item/seedplanter_3"
+        },
+        "seedplanter_4": {
+            "textures": "textures/items/item/seedplanter_4"
+        },
+        "seedplanter_5": {
+            "textures": "textures/items/item/seedplanter_5"
+        },
+        "seedplanter_6": {
+            "textures": "textures/items/item/seedplanter_6"
+        },
+        "seedplanter_7": {
+            "textures": "textures/items/item/seedplanter_7"
+        },
+        "seedplanter_8": {
+            "textures": "textures/items/item/seedplanter_8"
+        },
+        "seedplanter_9": {
+            "textures": "textures/items/item/seedplanter_9"
+        },
+        "sell_stick_commun": {
+            "textures": "textures/items/stick/sell_stick_commun"
+        },
+        "sell_stick_epique": {
+            "textures": "textures/items/stick/sell_stick_epique"
+        },
+        "sell_stick_legendaire": {
+            "textures": "textures/items/stick/sell_stick_legendaire"
+        },
+        "sell_stick_rare": {
+            "textures": "textures/items/stick/sell_stick_rare"
+        },
+        "size_stick": {
+            "textures": "textures/items/stick/size_stick"
+        },
+        "softwood_bark": {
+            "textures": "textures/items/wood_bark/softwood_bark"
+        },
+        "steel_ingot": {
+            "textures": "textures/items/ingot/steel_ingot"
+        },
+        "switch_ball": {
+            "textures": "textures/items/item/switch_ball"
+        },
+        "teak_bark": {
+            "textures": "textures/items/wood_bark/teak_bark"
+        },
+        "tp_stick": {
+            "textures": "textures/items/stick/tp_stick"
+        },
+        "view_stick": {
+            "textures": "textures/items/stick/view_stick"
+        },
+        "void_petal": {
+            "textures": "textures/items/end/void_petal"
+        },
+        "voidwood_bark": {
+            "textures": "textures/items/wood_bark/voidwood_bark"
+        },
+        "walnut_bark": {
+            "textures": "textures/items/wood_bark/walnut_bark"
+        },
+        "web_trap": {
+            "textures": "textures/items/item/web_trap"
+        },
+        "worm": {
+            "textures": "textures/items/fish/worm"
+        },
+        "xylia_bark": {
+            "textures": "textures/items/wood_bark/xylia_bark"
+        },
+        "zombie_gemme": {
+            "textures": "textures/items/item/zombie_gemme"
+        }
     }
-  }
 }

@@ -1,203 +1,110 @@
 {
-  "format_version": [
-    1,
-    1,
-    0
-  ],
-  "linesia:zombie_generator": {
-    "textures": "zombie_generator",
-    "sound": "stone"
-  },
-  "linesia:pigman_generator": {
-    "textures": "pigman_generator",
-    "sound": "stone"
-  },
-  "linesia:whiter_generator": {
-    "textures": "whiter_generator",
-    "sound": "stone"
-  },
-  "linesia:enderman_generator": {
-    "textures": "enderman_generator",
-    "sound": "stone"
-  },
-  "linesia:ore_generator_t1": {
-    "sound": "stone"
-  },
-  "linesia:ore_generator_t2": {
-    "sound": "stone"
-  },
-  "linesia:ore_generator_t3": {
-    "sound": "stone"
-  },
-  "linesia:gate_forcefield": {
-    "sound": "glass"
-  },
-  "linesia:gate_padlock": {
-    "sound": "chain"
-  },
-  "linesia:mine_geode_amethyste_ore": {
-    "sound": "amethyst_block"
-  },
-  "linesia:mine_forge_rubis_ore": {
-    "sound": "stone"
-  },
-  "linesia:mine_forge_random_ore": {
-    "sound": "stone"
-  },
-  "linesia:mine_enfer_onyx_ore": {
-    "sound": "stone"
-  },
-  "linesia:mine_enfer_random_ore": {
-    "sound": "stone"
-  },
-  "linesia:mine_nether_rubis_ore": {
-    "sound": "nether_gold_ore"
-  },
-  "linesia:mine_nether_onyx_random_ore": {
-    "sound": "nether_gold_ore"
-  },
-  "linesia:mine_nether_onyx_ore": {
-    "sound": "nether_gold_ore"
-  },
-  "linesia:mine_pvp_amethyste_ore": {
-    "sound": "amethyst_block"
-  },
-  "linesia:mine_pvp_rubis_ore": {
-    "sound": "deepslate"
-  },
-  "linesia:mine_pvp_rubis_random_ore": {
-    "sound": "deepslate"
-  },
-  "linesia:mine_pvp_onyx_random_ore": {
-    "sound": "deepslate"
-  },
-  "linesia:energy_crank": {
-    "sound": "metal"
-  },
-  "linesia:energy_solar": {
-    "sound": "glass"
-  },
-  "linesia:energy_wind": {
-    "sound": "metal"
-  },
-  "linesia:energy_watermill": {
-    "sound": "metal"
-  },
-  "linesia:energy_boiler": {
-    "sound": "metal"
-  },
-  "linesia:energy_biogas": {
-    "sound": "metal"
-  },
-  "linesia:energy_reactor": {
-    "sound": "metal"
-  },
-  "linesia:energy_battery": {
-    "sound": "metal"
-  },
-  "linesia:energy_battery_large": {
-    "sound": "metal"
-  },
-  "linesia:energy_battery_crystal": {
-    "sound": "metal"
-  },
-  "linesia:energy_cable_amethyst": {
-    "sound": "amethyst_block"
-  },
-  "linesia:energy_cable_ruby": {
-    "sound": "copper"
-  },
-  "linesia:energy_cable_onyx": {
-    "sound": "stone"
-  },
-  "linesia:energy_pipe": {
-    "sound": "glass"
-  },
-  "linesia:energy_pipe_filter": {
-    "sound": "glass"
-  },
-  "linesia:energy_conveyor": {
-    "sound": "metal"
-  },
-  "linesia:energy_harvester": {
-    "sound": "metal"
-  },
-  "linesia:energy_grinder": {
-    "sound": "metal"
-  },
-  "linesia:energy_vacuum": {
-    "sound": "metal"
-  },
-  "linesia:energy_sprinkler": {
-    "sound": "metal"
-  },
-  "linesia:energy_drill": {
-    "sound": "metal"
-  },
-  "linesia:energy_lumber": {
-    "sound": "wood"
-  },
-  "linesia:energy_fisher": {
-    "sound": "wood"
-  },
-  "linesia:energy_accelerator": {
-    "sound": "metal"
-  },
-  "linesia:energy_crafter": {
-    "sound": "wood"
-  },
-  "linesia:energy_sensor": {
-    "sound": "metal"
-  },
-  "linesia:energy_alarm": {
-    "sound": "metal"
-  },
-  "linesia:energy_blast_door": {
-    "sound": "metal"
-  },
-  "linesia:energy_portcullis": {
-    "sound": "metal"
-  },
-  "linesia:energy_airlock": {
-    "sound": "metal"
-  },
-  "linesia:energy_door_cell": {
-    "sound": "metal"
-  },
-  "linesia:totem_bear_x": {
-    "sound": "wood"
-  },
-  "linesia:totem_bear_z": {
-    "sound": "wood"
-  },
-  "linesia:totem_wolf_x": {
-    "sound": "wood"
-  },
-  "linesia:totem_wolf_z": {
-    "sound": "wood"
-  },
-  "linesia:totem_frog_x": {
-    "sound": "wood"
-  },
-  "linesia:totem_frog_z": {
-    "sound": "wood"
-  },
-  "linesia:totem_owl_x": {
-    "sound": "wood"
-  },
-  "linesia:totem_owl_z": {
-    "sound": "wood"
-  },
-  "linesia:totem_sun_x": {
-    "sound": "wood"
-  },
-  "linesia:totem_sun_z": {
-    "sound": "wood"
-  },
-  "linesia:enriched_soil": {
-    "sound": "gravel"
-  },
-  "linesia:onyx_crop": {
-    "sound": "amethyst_cluster"
-  }
+    "format_version": [
+        1,
+        1,
+        0
+    ],
+    "linesia:zombie_generator": {
+        "textures": "zombie_generator",
+        "sound": "stone"
+    },
+    "linesia:pigman_generator": {
+        "textures": "pigman_generator",
+        "sound": "stone"
+    },
+    "linesia:whiter_generator": {
+        "textures": "whiter_generator",
+        "sound": "stone"
+    },
+    "linesia:enderman_generator": {
+        "textures": "enderman_generator",
+        "sound": "stone"
+    },
+    "linesia:ore_generator_t1": {
+        "sound": "stone"
+    },
+    "linesia:ore_generator_t2": {
+        "sound": "stone"
+    },
+    "linesia:ore_generator_t3": {
+        "sound": "stone"
+    },
+    "linesia:gate_forcefield": {
+        "sound": "glass"
+    },
+    "linesia:gate_padlock": {
+        "sound": "chain"
+    },
+    "linesia:mine_geode_amethyste_ore": {
+        "sound": "amethyst_block"
+    },
+    "linesia:mine_forge_rubis_ore": {
+        "sound": "stone"
+    },
+    "linesia:mine_forge_random_ore": {
+        "sound": "stone"
+    },
+    "linesia:mine_enfer_onyx_ore": {
+        "sound": "stone"
+    },
+    "linesia:mine_enfer_random_ore": {
+        "sound": "stone"
+    },
+    "linesia:mine_nether_rubis_ore": {
+        "sound": "nether_gold_ore"
+    },
+    "linesia:mine_nether_onyx_random_ore": {
+        "sound": "nether_gold_ore"
+    },
+    "linesia:mine_nether_onyx_ore": {
+        "sound": "nether_gold_ore"
+    },
+    "linesia:mine_pvp_amethyste_ore": {
+        "sound": "amethyst_block"
+    },
+    "linesia:mine_pvp_rubis_ore": {
+        "sound": "deepslate"
+    },
+    "linesia:mine_pvp_rubis_random_ore": {
+        "sound": "deepslate"
+    },
+    "linesia:mine_pvp_onyx_random_ore": {
+        "sound": "deepslate"
+    },
+    "linesia:totem_bear_x": {
+        "sound": "wood"
+    },
+    "linesia:totem_bear_z": {
+        "sound": "wood"
+    },
+    "linesia:totem_wolf_x": {
+        "sound": "wood"
+    },
+    "linesia:totem_wolf_z": {
+        "sound": "wood"
+    },
+    "linesia:totem_frog_x": {
+        "sound": "wood"
+    },
+    "linesia:totem_frog_z": {
+        "sound": "wood"
+    },
+    "linesia:totem_owl_x": {
+        "sound": "wood"
+    },
+    "linesia:totem_owl_z": {
+        "sound": "wood"
+    },
+    "linesia:totem_sun_x": {
+        "sound": "wood"
+    },
+    "linesia:totem_sun_z": {
+        "sound": "wood"
+    },
+    "linesia:enriched_soil": {
+        "sound": "gravel"
+    },
+    "linesia:onyx_crop": {
+        "sound": "amethyst_cluster"
+    }
 }
